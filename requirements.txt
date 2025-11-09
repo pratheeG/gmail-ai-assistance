@@ -5,3 +5,10 @@ langchain-community
 langchain-core
 langsmith
 langchain-groq
+langchain-google-community
+langchain-openai
+openai
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2
+beautifulsoup4
